@@ -1,0 +1,17 @@
+{
+  "name": "Mein Sack",
+  "short_name": "Sack",
+  "description": "Schnell notieren, worauf du stolz sein kannst. Jeder Zettel landet in deinem Sack.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4b3a63",
+  "theme_color": "#4e3d66",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
